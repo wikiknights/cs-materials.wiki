@@ -1,0 +1,4 @@
+- The `src` folder contains all the materials created, and each folder `src/*` contains the resources for that specific topic. A table of contents is created in `README.md` to show all of these folders, sorted (roughly) by the order in which they are taught in Introduction to C (COP 3223).
+    - Should there be more material for other courses added later, this structure would be adjusted to something akin to `src/cop3223/*` for materials pertaining to Introduction to C.
+
+- The build folder contains just for now a script (`md_to_html.c`) that will convert markdown files into HTML, DOCX, and PDF formats.
