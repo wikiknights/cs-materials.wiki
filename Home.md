@@ -2,4 +2,4 @@
 
 This serves as a repository of information for contributing to this project.
 
-Please view the table of contents for more information!
+Please view the [Table of Contents](https://github.com/Wiki-Knights/CS-Materials/wiki/Table-of-Contents) for more information!
