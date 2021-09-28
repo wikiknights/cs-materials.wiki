@@ -1,4 +1,4 @@
-Making Changes to the Repository
+[Making Changes to the Repository](https://github.com/Wiki-Knights/CS-Materials/wiki/Making-Changes-to-the-Repository)
 
 Repository Structure
 
