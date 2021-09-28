@@ -8,4 +8,4 @@
 
 [Setting up a Coding Environment](https://github.com/Wiki-Knights/CS-Materials/wiki/Setting-up-a-Coding-Environment)
 
-Operating the Build Script
+[Operating the Build Script](https://github.com/Wiki-Knights/CS-Materials/wiki/Operating-the-Build-Script)
