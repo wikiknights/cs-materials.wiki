@@ -1,0 +1,1 @@
+If you are new to using `git` or GitHub, the easiest way to make changes is by downloading the GitHub Desktop client (https://desktop.github.com/), so you do not have to involve yourself with the command line and get started relatively easily. For writing markdown and viewing the changes you make, VS Code (https://code.visualstudio.com/) supports markdown natively.
