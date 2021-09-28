@@ -4,7 +4,7 @@
 
 [Document Structure](https://github.com/Wiki-Knights/CS-Materials/wiki/Document-Structure)
 
-Document Contents
+[Document Contents](https://github.com/Wiki-Knights/CS-Materials/wiki/Document-Contents)
 
 Setting up a Coding Environment
 
