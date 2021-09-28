@@ -1,0 +1,3 @@
+At the time being, all the material in the repository are geared towards the Introduction to C course (COP 3223) at UCF. They can be anywhere in difficulty, but should stay strictly within their subject areas and only require information that would normally precede it. For example, don't write a question involving dynamic memory allocation in the arrays questions, even if it relates to arrays, since DMA is a more complex topic. That question would be better placed with DMA.
+
+If there is material outside of COP 3223 that you would like to add, that is perfectly okay, but first categorize the markdown files by course (See [Repository Structure](https://github.com/Wiki-Knights/CS-Materials/wiki/Repository-Structure) for detail).
