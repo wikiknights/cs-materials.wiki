@@ -2,7 +2,7 @@
 
 [Repository Structure](https://github.com/Wiki-Knights/CS-Materials/wiki/Repository-Structure)
 
-Document Structure
+[Document Structure](https://github.com/Wiki-Knights/CS-Materials/wiki/Document-Structure)
 
 Document Contents
 
