@@ -1,3 +1,8 @@
 For now, this script works by using a combination of `pandoc` and a Python library called `premailer` to convert the markdown files to HTML, DOCX, and PDF. `pandoc` takes care of the conversion, and `premailer` will adjust the HTML output from `pandoc` into a format that can be copy-pasted into Webcourses without losing its formatting (Webcourses does not support the `<style>` tag).
 
 To use the script, ensure that you have `pandoc` (and possible additional programs needed for the PDF output) and `premailer` set up. Run the script using `./md_to_html.sh <markdown file name>`.
+
+**Required Software:**
+- `pandoc` (Visit your package manager)
+- Python 3 library: `premailer` (Use `pip install premailer`)
+- For PDF export: LaTeX libraries - `texlive-core`, `texlive-latexextra`
