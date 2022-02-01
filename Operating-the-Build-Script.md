@@ -5,4 +5,4 @@ To use the script, ensure that you have `pandoc` (and possible additional progra
 **Required Software:**
 - `pandoc` (Visit your package manager)
 - Python 3 library: `premailer` (Use `pip install premailer`)
-- For PDF export: LaTeX libraries - `texlive-core`, `texlive-latexextra`
+- For PDF export: LaTeX libraries - `texlive-core`, `texlive-latexextra` (Visit your package manager)
