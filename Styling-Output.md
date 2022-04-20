@@ -1,0 +1,1 @@
+See the pandoc-templates wiki for more information: https://github.com/Wiki-Knights/pandoc-templates/wiki
