@@ -12,3 +12,13 @@ printf("This code block will not have line numbers.\n");
 printf("This code block will have line numbers.\n");
 ```
 ````
+
+
+When creating numbered lists of practice problems, use `@.` to number the lists. This allows new problems to be added later with automatic renumbering. (See https://pandoc.org/MANUAL.html#numbered-example-lists for more details.)
+
+For example:
+``` md
+@. This is the first question.
+@. This is the second question.
+@. This is the third question.
+```
