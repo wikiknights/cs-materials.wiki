@@ -4,6 +4,8 @@ Right now, each document is written in a markdown file (making it both portable 
 
 Each file can have a metadata block at the top (in the form of YAML) that specifies the title of each the document and its author(s). (See https://pandoc.org/MANUAL.html#extension-yaml_metadata_block for more details.)
 
+*Note: Metadata blocks are not required in a document.*
+
 For example:
 ``` yaml
 ---
