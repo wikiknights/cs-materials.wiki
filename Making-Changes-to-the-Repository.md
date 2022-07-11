@@ -4,6 +4,20 @@ Hello! This repository is public and open-source, as free as can be! While you c
 
 The only other step needed to work with the repository is to clone with `--recurse-submodules`. (See the first paragraph in "Details".) `git clone` is the only command that the previous setting does not apply to.
 
+## Post-Checkout Hook
+
+You may also want to add a post-checkout hook in order to auto-checkout any submodules. Since there are sometimes differences in the submodules between branches of the supermodule, this can cause some editors and git clients to believe there are changes to the submodule. This may not necessarily be true, but is instead a byproduct of switching branches.
+
+Post-checkout hook (`.git/hooks/post-checkout`):
+
+``` sh
+#!/bin/sh
+#
+# Hook to automatically checkout any submodules once checking out a branch.
+
+git submodule foreach 'git checkout $sha1'
+```
+
 ## Details
 
 To clone this repository, use `git clone --recurse-submodules` so that the pandoc-templates submodule is included. These templates are used for style and formatting when pandoc is converting to (primarily) HTML.
