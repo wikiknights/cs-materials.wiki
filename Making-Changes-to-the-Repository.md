@@ -18,6 +18,8 @@ Post-checkout hook (`.git/hooks/post-checkout`):
 git submodule foreach 'git checkout $sha1'
 ```
 
+This is not added to the repository because it may create unwanted behavior if any work is being done to a submodule.
+
 ## Details
 
 To clone this repository, use `git clone --recurse-submodules` so that the pandoc-templates submodule is included. These templates are used for style and formatting when pandoc is converting to (primarily) HTML.
