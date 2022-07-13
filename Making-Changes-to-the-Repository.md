@@ -20,7 +20,7 @@ Post-checkout hook (`.git/hooks/post-checkout`):
 git submodule foreach 'git checkout $sha1'
 ```
 
-This is not added to the repository because it may create unwanted behavior if any work is being done to a submodule.
+This is not added to the repository because it may create unwanted behavior if any work is being done to a submodule. However, this hook is recommended for editors that do not intend to make any modifications to templates.
 
 ## Details
 
