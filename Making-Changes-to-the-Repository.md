@@ -1,4 +1,6 @@
-Hello! This repository is public and open-source, as free as can be! While you can view to your heart's content, editing is restricted to members of Wiki Knights, an organization at the University of Central Florida. If you are such a member and want to make changes, let one of the club officers know and you will be added to the list of contributors. This repository is set up with a submodule for pandoc templates. This can make development difficult and confusing, especially for users new to `git`, so these are the commands to run for various common situations that you may experience.
+Hello! This repository is public and open-source, as free as can be! While you can view to your heart's content, editing is restricted to members of Wiki Knights, an organization at the University of Central Florida. If you are such a member and want to make changes, let one of the club officers know and you will be added to the list of contributors.
+
+This repository is set up with a submodule for pandoc templates. This can make development difficult and confusing, especially for users new to `git`, so these are the commands to run for various common situations that you may experience.
 
 **To make working in submodules automatic, use the following command to set this:** `git config --local submodule.recurse true`
 
