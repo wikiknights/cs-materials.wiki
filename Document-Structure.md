@@ -34,6 +34,13 @@ author: Danny Dorito
 ---
 ```
 
+By default, a table of contents is added to the top of the page, but this can be disabled on a specific page by adding "`toc: false`" to a metadata block:
+``` yaml
+---
+toc: false
+---
+```
+
 ## Code Blocks
 
 *Note:* Code blocks (indicated by 3 back-ticks) can have line numbers added to the final output if the `numberLines` class is added. Notice the change in syntax if more than one class attribute is applied to a code block. (See https://pandoc.org/MANUAL.html#extension-fenced_code_attributes for more details.)
