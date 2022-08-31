@@ -66,3 +66,10 @@ For example:
 @. This is the second question.
 @. This is the third question.
 ```
+
+## Hide Headings from Table of Contents
+
+To hide a heading from a page's table of contents, add the `unlisted` class to the heading. For example:
+``` md
+# My Heading {.unlisted}
+```
