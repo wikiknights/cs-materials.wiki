@@ -1,6 +1,6 @@
 Hello! This repository is public and open-source, as free as can be! While you can view to your heart's content, editing is restricted to members of Wiki Knights, a student organization at the University of Central Florida. If you are such a member and want to make changes, let one of the club officers know and you will be added to the list of contributors.
 
-Anyone, regardless of being a member, can also submit pull requests for new additions or changes!
+Anyone, regardless of being a member, can also submit pull requests for new additions or changes! Anyone is also free to make forks or redistribute!
 
 ---
 
