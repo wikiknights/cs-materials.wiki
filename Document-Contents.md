@@ -8,4 +8,8 @@ Material can be anywhere in difficulty, but should stay strictly within their su
 
 "Evergreen" refers to the idea that a page remains fresh and relevant ("green") forever. In other words, no matter how much time passes, the information contained within this project remains relevant. (Obviously, a project containing lots of information about the C language may itself become irrelevant if C is no longer used, but this is a separate issue.)
 
-The goal with evergreen content is to write in a way that does not rely on any information that could go out-of-date. Information about what is in the standard C99 standard? Great. That is a time-tested standard that isn't changing in the foreseeable future. Linking to the C99 standard in a separate page? This, while good information that probably won't age very quickly, will be contained on a page that will inevitably change or disappear one day. If there is relevant information on an external page, it should likely be within this project itself.
+The goal with evergreen content is to write in a way that does not rely on any information that could go out-of-date.
+
+- Information about what is in the standard C99 standard? Great. That is a time-tested standard that isn't changing in the foreseeable future.
+- Linking to the C99 standard in a separate page? This, while good information that probably won't age very quickly, will be contained on a page that will inevitably change or disappear one day. If there is relevant information on an external page, it should likely be within this project itself.
+- What about a cool, interactive page that shows off some aspect of a concept? It may be worth adding to the main homepage with the other additional resources.
