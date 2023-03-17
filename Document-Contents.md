@@ -12,4 +12,4 @@ The goal with evergreen content is to write in a way that does not rely on any i
 
 - Writing about what is in the standard C99 standard? Great. That is a time-tested standard that isn't changing in the foreseeable future.
 - *Linking* to the C99 standard in a separate page? This, while good information that probably won't age very quickly, will be contained on a page that will inevitably change or disappear one day. If there is relevant information on an external page, it should likely be within this project itself.
-- What about a cool, interactive page that shows off some aspect of a concept? It may be worth adding to the main homepage with the other additional resources.
+- What about a cool, interactive page that shows off some aspect of a concept? It may be worth adding to the main homepage with the other additional resources. (This page, while technically not evergreen, at least centralizes all external links, making it less difficult to maintain.)
