@@ -2,6 +2,8 @@ Hello! This repository is public and open-source, as free as can be! While you c
 
 Anyone, regardless of being a member, can also submit pull requests for new additions or changes! Anyone is also free to make forks or redistribute!
 
+Please see the project board here: https://github.com/orgs/wikiknights/projects/1/
+
 ---
 
 # Repository Setup
