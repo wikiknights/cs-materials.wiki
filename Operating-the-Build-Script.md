@@ -3,7 +3,7 @@ The `md_to_html.sh` script works by using a combination of `pandoc` and (optiona
 To use the script, ensure that you have `pandoc` (and possible additional programs needed for the PDF output) set up. Run the script using `./md_to_html.sh <markdown file name>`.
 
 **Required Software and Dependencies:**
-- `pandoc` (Visit your package manager)
+- `pandoc` >= 3.0 (Visit your package manager)
 - For PDF export: LaTeX libraries - `texlive-core`, `texlive-latexextra` (Visit your package manager)
 - The font "Fira Code" must be installed for PDF output. (https://github.com/tonsky/FiraCode/wiki/Installing)
 
