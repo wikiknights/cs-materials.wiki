@@ -15,4 +15,4 @@
 
 # File Naming Conventions
 
-File names are written in kebab-case.
+File names are written in kebab-case. Spaces should not be used in file names.
