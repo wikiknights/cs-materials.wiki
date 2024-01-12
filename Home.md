@@ -2,16 +2,20 @@
 
 This serves as a source of information for contributing to this project.
 
-[Making Changes to the Repository](https://github.com/Wiki-Knights/CS-Materials/wiki/Making-Changes-to-the-Repository)
+[[Making Changes to the Repository]]: Introduction and repository cloning.
 
-[Repository Structure](https://github.com/Wiki-Knights/CS-Materials/wiki/Repository-Structure)
+[[Setting up a Coding Environment]]
 
-[Document Structure](https://github.com/Wiki-Knights/CS-Materials/wiki/Document-Structure)
+[[Operating the Build Script]]
 
-[Document Contents](https://github.com/Wiki-Knights/CS-Materials/wiki/Document-Contents)
+[[Repository Structure]]: How files are organized within the project.
 
-[Setting up a Coding Environment](https://github.com/Wiki-Knights/CS-Materials/wiki/Setting-up-a-Coding-Environment)
+[[Document Structure]]: Syntax for writing documents.
 
-[Operating the Build Script](https://github.com/Wiki-Knights/CS-Materials/wiki/Operating-the-Build-Script)
+[[Document Contents]]: Style guide for what should/shouldn't be in a document.
 
-[Styling Output](https://github.com/Wiki-Knights/CS-Materials/wiki/Styling-Output)
+[[Styling Output]]: How to modify the formatting of HTML/PDF/DOCX exports.
+
+---
+
+[[Extra Credits]]
