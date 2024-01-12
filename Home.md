@@ -1,4 +1,4 @@
-**Welcome to the CS-Materials wiki!**
+**Welcome to the cs-materials wiki!**
 
 This serves as a source of information for contributing to this project.
 
