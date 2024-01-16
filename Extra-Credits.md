@@ -17,3 +17,7 @@ This page was inspired or assisted in part by numerous sources. If you are looki
 - https://github.com/zakirullin/cognitive-load
 - https://testing.googleblog.com/2023/11/write-clean-code-to-reduce-cognitive.html
 - https://stackoverflow.blog/2021/12/23/best-practices-for-writing-code-comments/
+- https://wasp-lang.dev/blog/2023/10/12/on-importance-of-naming-in-programming
+- https://jwdallas.com/posts/namingcssvariables/
+- https://sapegin.me/blog/naming/
+- https://makimo.com/blog/scientific-perspective-on-naming-in-programming/
