@@ -6,7 +6,7 @@ This serves as a source of information for contributing to this project.
 
 [[Setting up a Coding Environment]]
 
-[[Operating the Build Script]]
+[[Operating the Build Scripts]]
 
 [[Repository Structure]]: How files are organized within the project.
 
