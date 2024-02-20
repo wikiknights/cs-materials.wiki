@@ -1,6 +1,6 @@
-*Note:* The build script is expected to run in a Unix-type environment.
+All scripts can be found in the `build/` folder in the project. To use the scripts, ensure that you have `pandoc` (and possible additional programs needed for the PDF output) set up.
 
-To use the script, ensure that you have `pandoc` (and possible additional programs needed for the PDF output) set up.
+*Note:* The build script is expected to run in a Unix-type environment.
 
 **Required Software and Dependencies:**
 - `pandoc` >= 3.0 (Visit your package manager)
