@@ -1,6 +1,6 @@
 A sample markdown file can be found here in the `doc` folder: https://github.com/wikiknights/cs-materials/blob/main/doc/sample-file.md
 
-Right now, each document is written in a markdown file (making it both portable and easy to write). Information on markdown syntax can be found [here](https://www.markdownguide.org/basic-syntax/). These markdown files are then converted to other formats via a build script. The primary tool used to convert is called pandoc, and it uses an extended version of markdown for this. This gives additional flexibility for documents where needed. Information on these extensions can be found [here](https://garrettgman.github.io/rmarkdown/authoring_pandoc_markdown.html).
+Right now, each document is written in a markdown file (making it both portable and easy to write). Information on markdown syntax can be found [here](https://www.markdownguide.org/basic-syntax/). These markdown files are then converted to other formats via a build script. The primary tool used to convert is called `pandoc`, and it uses an extended version of markdown for this. This gives additional flexibility for documents where needed. Information on these extensions can be found [here](https://garrettgman.github.io/rmarkdown/authoring_pandoc_markdown.html).
 
 ## Metadata Blocks
 
