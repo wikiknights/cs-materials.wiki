@@ -1,3 +1,7 @@
+The scripts are provided as a manual alternative to the automatic process using Docker listed within the `docker/docker.md` file of the project. These are used internally within the automatic process, but is available for reference or extended use.
+
+---
+
 All scripts can be found in the `build/` folder in the project. To use the scripts, ensure that you have `pandoc` (and possible additional programs needed for the PDF output) set up.
 
 *Note:* The build script is expected to run in a Unix-type environment.
