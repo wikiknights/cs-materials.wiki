@@ -10,7 +10,7 @@ Please see the project board here for areas on where to contribute: https://gith
 
 This repository is set up with a submodule for pandoc templates. This can make development difficult and confusing, especially for users new to `git`, so the "Details" section below shows the commands to run for various common situations that you may experience.
 
-**To make working in submodules automatic, use the following command to set this:** `git config --local submodule.recurse true`
+**To make working in submodules automatic, use the following command to set this:** `git config --global submodule.recurse true`
 
 The only other step needed to work with the repository is to initially clone with `--recurse-submodules`. (See the first paragraph in "Details".) `git clone` is the only command that the previous setting does not apply to.
 
